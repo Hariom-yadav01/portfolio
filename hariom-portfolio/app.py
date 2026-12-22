@@ -7,8 +7,8 @@ st.set_page_config(page_title="Hariom Yadav | Data & Software Engineer", page_ic
 PROFILE = {
     "name": "Hariom Yadav",
     "headline": "Aspiring Data Engineer",
-    "email": "your.email@example.com",
-    "github": "https://github.com/your-github-username",
+    "email": "hariomyadav2440@gmail.com",
+    "github": "https://github.com/Hariom-yadav01",
     "linkedin": "https://www.linkedin.com/in/your-linkedin-username/",
     "resume_url": "",
     "college": "Rustamji Institute of Technology (RIT), BSF Academy, Gwalior",
