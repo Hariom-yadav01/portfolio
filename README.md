@@ -1,6 +1,6 @@
 # Hariom Yadav — Portfolio
 
-A responsive, interactive portfolio built with **Python + Streamlit**, highlighting Data Engineering, backend development, analytics and machine-learning projects.
+A responsive, interactive portfolio built with **Python + Streamlit**, highlighting Data Engineering, backend development, analytics and ML projects.
 
 ## Features
 - Dark responsive layout with animated hero and card hover transitions
